@@ -1,0 +1,1345 @@
+{
+  "header": "BEACON COMPUTING INITIATIVE",
+  "lead_developer": "Chance Joaquin Boone",
+  "developer_initials": "CJB",
+  "timezone": "America/Los_Angeles",
+  "schema": "bci.source-document-manifest.v1",
+  "project_number": "P0010",
+  "document_number": "D000005",
+  "revision": 1,
+  "date": "2026-12-06",
+  "developer_seal": "CJB-DEV-2026-12-06-P0010-D000005-R0001",
+  "repository": "BeaconComputingInitiative/BCIPitch",
+  "snapshot_commit": "3e9996ba03a3e41cc449fdf63965e91b5a4d1794",
+  "scope": "Existing Markdown, text, reStructuredText, AsciiDoc, PDF, Word and OpenDocument source documents. BCI numbering/control files are excluded.",
+  "preservation_policy": "Hash original bytes; do not edit source content, headers, timestamps or developer logs. Store new IDs and verification evidence here. Audit issue time is distinct from historical source timestamps.",
+  "developer_logs": [],
+  "coverage": {
+    "documents_hashed": 30,
+    "unresolved_original_creation_dates": 30,
+    "alignment_counts": {
+      "NO_DEVELOPER_LOG_AVAILABLE": 30
+    }
+  },
+  "documents": [
+    {
+      "path": "README.md",
+      "project_number": "P0010",
+      "document_number": "D000007",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0010-D000007-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "477e8c76ebd90dc9221c420d9ecc162549812b0a562a3d5fa15bf39b6417e7ce",
+      "bytes": 14254,
+      "github_blob_sha": "fff46b7044a6a23b2bc5901b5d72f21c3cd53224",
+      "source_snapshot_commit": "3e9996ba03a3e41cc449fdf63965e91b5a4d1794",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "3e9996ba03a3e41cc449fdf63965e91b5a4d1794",
+          "author_date": "2026-11-07T01:15:03Z",
+          "committer_date": "2026-11-07T01:15:03Z",
+          "subject": "docs(a440): remove unapproved Erudite management plan from graphs"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "1f546ab81d7018fff8181ac3aa34388f1c05e665",
+          "author_date": "2026-11-02T03:06:20Z",
+          "committer_date": "2026-11-02T03:06:20Z",
+          "subject": "docs: publish comprehensive BCI A440 Tonal Network Model architecture README"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "TRADEMARKS.md",
+      "project_number": "P0010",
+      "document_number": "D000008",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0010-D000008-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "d5d266772831bf2287523661a0ad638e195e3103397b6922aa23fcd91c9105af",
+      "bytes": 1699,
+      "github_blob_sha": "1b268b47e03917a2d20e9c4595dfc3d3b9f0e8ec",
+      "source_snapshot_commit": "3e9996ba03a3e41cc449fdf63965e91b5a4d1794",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "5fc88a582a0b29a9a060512a9fa9687b27bd8612",
+          "author_date": "2026-11-02T12:27:28Z",
+          "committer_date": "2026-11-02T12:27:28Z",
+          "subject": "docs(a440): correct foundation model naming in TRADEMARKS.md"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "af6ea22c2c2f8d5bf8ab9cc2d4c237bd3a8709fd",
+          "author_date": "2026-11-02T12:22:06Z",
+          "committer_date": "2026-11-02T12:22:06Z",
+          "subject": "docs(brand): record BCIPitch and A440n6 trademark claims and filing distinction"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "datasets/financial/v1.1.0/PUBLICATION.md",
+      "project_number": "P0010",
+      "document_number": "D000009",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0010-D000009-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "968848428283f8cb9c14b68f30a5cd82c067cd19caa9f5a4f6d60da5f4bd2f1d",
+      "bytes": 2405,
+      "github_blob_sha": "02835c1e9beb8038d843e0e0d0e08d7bbd5254b5",
+      "source_snapshot_commit": "3e9996ba03a3e41cc449fdf63965e91b5a4d1794",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [
+        {
+          "line": 5,
+          "text": "**Dataset version:** 1.1.0  "
+        }
+      ],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "4518399cdb4f1ad4f570e924683390a8a43c5afd",
+          "author_date": "2026-11-02T15:27:04Z",
+          "committer_date": "2026-11-02T15:27:04Z",
+          "subject": "docs(a440): register verified financial dataset v1.1.0 and safe publisher"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "4518399cdb4f1ad4f570e924683390a8a43c5afd",
+          "author_date": "2026-11-02T15:27:04Z",
+          "committer_date": "2026-11-02T15:27:04Z",
+          "subject": "docs(a440): register verified financial dataset v1.1.0 and safe publisher"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "docs/DEVLOG.md",
+      "project_number": "P0010",
+      "document_number": "D000010",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0010-D000010-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "224f4eaa9677ac13b58bcab1c2fa04b76a33a5c51272468d82fed0f61f66b6a2",
+      "bytes": 24129,
+      "github_blob_sha": "89876879670ec76151777dc7815b482ee4b1bb46",
+      "source_snapshot_commit": "3e9996ba03a3e41cc449fdf63965e91b5a4d1794",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [
+        {
+          "line": 25,
+          "text": "**Version:** v0.1.0"
+        }
+      ],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "0323c19f1a3d264f8f8a34dfb9303c64b9bf8884",
+          "author_date": "2026-11-03T18:17:03Z",
+          "committer_date": "2026-11-03T18:17:03Z",
+          "subject": "feat(a440): publish U2.1 model and consolidated weight, seven-industry, dataset audit"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "6967fdb7799ae4fe3bc7b668339154784656e099",
+          "author_date": "2026-11-02T04:04:56Z",
+          "committer_date": "2026-11-02T04:04:56Z",
+          "subject": "docs(bcipitch): preserve engineering log and compute audit"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "docs/PIPELINES.md",
+      "project_number": "P0010",
+      "document_number": "D000011",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0010-D000011-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "c30abf877cbc48f94107e5b9b1ffdc54c05040162732a45711d86dc5d8f5c4cc",
+      "bytes": 19724,
+      "github_blob_sha": "43b3418ccc37e4acd92354eeeadb38d579c61990",
+      "source_snapshot_commit": "3e9996ba03a3e41cc449fdf63965e91b5a4d1794",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "f36b2f12ee28e159aa59485f86ed15009a077fff",
+          "author_date": "2026-11-02T21:05:47Z",
+          "committer_date": "2026-11-02T21:05:47Z",
+          "subject": "docs(a440): update pipeline terminology to Neural Variant"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "cc4036ae2d1b4d6096ab0bae2d63334499c17067",
+          "author_date": "2026-11-02T03:14:59Z",
+          "committer_date": "2026-11-02T03:14:59Z",
+          "subject": "docs: add complete BCIPitch ingestion, measure, octet, training and deployment pipelines"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "docs/architecture/A440-CAPABILITY-LEARNING-GRAPHS-2026-11-06.md",
+      "project_number": "P0010",
+      "document_number": "D000012",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0010-D000012-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "39f8e59b7d12edb74134b304ee52f7b4c81869122894e5e7dbb10ef421e95e0f",
+      "bytes": 5622,
+      "github_blob_sha": "ecf395de750e3af173e5eaae299226ced18d0926",
+      "source_snapshot_commit": "3e9996ba03a3e41cc449fdf63965e91b5a4d1794",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [
+        {
+          "line": 6,
+          "text": "**Date:** 2026-11-06  "
+        }
+      ],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "3e9996ba03a3e41cc449fdf63965e91b5a4d1794",
+          "author_date": "2026-11-07T01:15:03Z",
+          "committer_date": "2026-11-07T01:15:03Z",
+          "subject": "docs(a440): remove unapproved Erudite management plan from graphs"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "490523f5b046684da54bcb940a1ebdefe6d1e364",
+          "author_date": "2026-11-07T01:12:36Z",
+          "committer_date": "2026-11-07T01:12:36Z",
+          "subject": "docs(a440): publish capability learning graphs and proposed Erudite management plane"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "docs/architecture/A440-CHROMATIC-COMPUTATIONAL-KERNEL-v0.4.0.md",
+      "project_number": "P0010",
+      "document_number": "D000013",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0010-D000013-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "332d3ae458dd9cc713abce4981258ecc3286c7a719ee7d02d293bdedd4713fd4",
+      "bytes": 8258,
+      "github_blob_sha": "ee4b64508984e83edf5758d16dcc2c07f3e6d45d",
+      "source_snapshot_commit": "3e9996ba03a3e41cc449fdf63965e91b5a4d1794",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [
+        {
+          "line": 10,
+          "text": "**Publication date:** 2026-11-02"
+        }
+      ],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "46a6a7286295d16ee5ed80a4ee24bc1b29484f16",
+          "author_date": "2026-11-02T12:27:26Z",
+          "committer_date": "2026-11-02T12:27:26Z",
+          "subject": "docs(a440): correct foundation model naming in docs/architecture/A440-CHROMATIC-COMPUTATIONAL-KERNEL-v0.4.0.md"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "46a6a7286295d16ee5ed80a4ee24bc1b29484f16",
+          "author_date": "2026-11-02T12:27:26Z",
+          "committer_date": "2026-11-02T12:27:26Z",
+          "subject": "docs(a440): correct foundation model naming in docs/architecture/A440-CHROMATIC-COMPUTATIONAL-KERNEL-v0.4.0.md"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "docs/architecture/A440-M2.16.2-CONCURRENT-RUNTIME-DESIGN.md",
+      "project_number": "P0010",
+      "document_number": "D000014",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0010-D000014-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "92bdd54f06a7c57aea85401b98b1837e501bc0bc98892b0e43a0401430d443ee",
+      "bytes": 6074,
+      "github_blob_sha": "6271bdf5ce33da86e4a256cec3ac333182792e76",
+      "source_snapshot_commit": "3e9996ba03a3e41cc449fdf63965e91b5a4d1794",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "0e5aa464fc3d08a3ff67d88281705efd456487bc",
+          "author_date": "2026-11-06T18:05:38Z",
+          "committer_date": "2026-11-06T18:05:38Z",
+          "subject": "docs(a440): publish M2.14\u2013M2.16 adaptation and concurrency design"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "0e5aa464fc3d08a3ff67d88281705efd456487bc",
+          "author_date": "2026-11-06T18:05:38Z",
+          "committer_date": "2026-11-06T18:05:38Z",
+          "subject": "docs(a440): publish M2.14\u2013M2.16 adaptation and concurrency design"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "docs/architecture/A440-NEURAL-VARIANT-N1.md",
+      "project_number": "P0010",
+      "document_number": "D000015",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0010-D000015-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "6f8cad0ba83d6eb91e0a803c51151ab6bcbc18e6bbd2ce38523322dfb4c4ca92",
+      "bytes": 4809,
+      "github_blob_sha": "5b4af2a083f884f8a5e16777a7f41ce17a10a215",
+      "source_snapshot_commit": "3e9996ba03a3e41cc449fdf63965e91b5a4d1794",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "792574c8e91b71f78344d1eb61c124a8ff95f1bf",
+          "author_date": "2026-11-02T21:29:49Z",
+          "committer_date": "2026-11-02T21:29:49Z",
+          "subject": "docs(a440): record contract-driven Neural Variant 20-endpoint research design"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "792574c8e91b71f78344d1eb61c124a8ff95f1bf",
+          "author_date": "2026-11-02T21:29:49Z",
+          "committer_date": "2026-11-02T21:29:49Z",
+          "subject": "docs(a440): record contract-driven Neural Variant 20-endpoint research design"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "docs/archive/README-legacy-N1-M4-2026-11-06.md",
+      "project_number": "P0010",
+      "document_number": "D000016",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0010-D000016-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "b4dffb76898a5b6850429d52dcf13de86d153447b973605b4175c539d2839721",
+      "bytes": 25016,
+      "github_blob_sha": "db07319aa51744133a61ee9c9c2f6a9be1d43ad0",
+      "source_snapshot_commit": "3e9996ba03a3e41cc449fdf63965e91b5a4d1794",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "15e07cc19fd8e502fb352b9c391f358296a74648",
+          "author_date": "2026-11-06T18:18:17Z",
+          "committer_date": "2026-11-06T18:18:17Z",
+          "subject": "docs(a440): modernize README current-to-origin and archive legacy"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "15e07cc19fd8e502fb352b9c391f358296a74648",
+          "author_date": "2026-11-06T18:18:17Z",
+          "committer_date": "2026-11-06T18:18:17Z",
+          "subject": "docs(a440): modernize README current-to-origin and archive legacy"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "docs/datasets/A440-JSONL-PIPELINE-STATUS.md",
+      "project_number": "P0010",
+      "document_number": "D000017",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0010-D000017-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "53a19d55bb3407532d794843492878e62eece4dbc8ba27c6ae11a2df76472005",
+      "bytes": 1714,
+      "github_blob_sha": "be5d705c7a618bfcb7ac55efc085bd269d357e01",
+      "source_snapshot_commit": "3e9996ba03a3e41cc449fdf63965e91b5a4d1794",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [
+        {
+          "line": 4,
+          "text": "**Date:** 2026-11-03"
+        }
+      ],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "0323c19f1a3d264f8f8a34dfb9303c64b9bf8884",
+          "author_date": "2026-11-03T18:17:03Z",
+          "committer_date": "2026-11-03T18:17:03Z",
+          "subject": "feat(a440): publish U2.1 model and consolidated weight, seven-industry, dataset audit"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "0323c19f1a3d264f8f8a34dfb9303c64b9bf8884",
+          "author_date": "2026-11-03T18:17:03Z",
+          "committer_date": "2026-11-03T18:17:03Z",
+          "subject": "feat(a440): publish U2.1 model and consolidated weight, seven-industry, dataset audit"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "docs/milestones/A440-2026-11-05-RESEARCH-UPDATE.md",
+      "project_number": "P0010",
+      "document_number": "D000018",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0010-D000018-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "357a234e58cde90393dd80d87d235908f15f16401a07188a970639180a04cd62",
+      "bytes": 4822,
+      "github_blob_sha": "01e12c8e5a4bade14c682d5ee36e73bb0dce6f11",
+      "source_snapshot_commit": "3e9996ba03a3e41cc449fdf63965e91b5a4d1794",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "50637f053ec550f9b90e51223ec5380390741c3f",
+          "author_date": "2026-11-06T18:02:00Z",
+          "committer_date": "2026-11-06T18:02:00Z",
+          "subject": "docs(a440): publish verified M2.11\u2013M2.13 research baseline"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "50637f053ec550f9b90e51223ec5380390741c3f",
+          "author_date": "2026-11-06T18:02:00Z",
+          "committer_date": "2026-11-06T18:02:00Z",
+          "subject": "docs(a440): publish verified M2.11\u2013M2.13 research baseline"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "docs/milestones/A440-M2.14-M2.16-RESEARCH-STATUS-2026-11-06.md",
+      "project_number": "P0010",
+      "document_number": "D000019",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0010-D000019-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "bc5f9999f4915f0bef69cd6228d5b40c101bfc0f17769633080b1681c82977e0",
+      "bytes": 6119,
+      "github_blob_sha": "f8a78df616296d2b3f45fd9d3726fae8d08f2b71",
+      "source_snapshot_commit": "3e9996ba03a3e41cc449fdf63965e91b5a4d1794",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "0e5aa464fc3d08a3ff67d88281705efd456487bc",
+          "author_date": "2026-11-06T18:05:38Z",
+          "committer_date": "2026-11-06T18:05:38Z",
+          "subject": "docs(a440): publish M2.14\u2013M2.16 adaptation and concurrency design"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "0e5aa464fc3d08a3ff67d88281705efd456487bc",
+          "author_date": "2026-11-06T18:05:38Z",
+          "committer_date": "2026-11-06T18:05:38Z",
+          "subject": "docs(a440): publish M2.14\u2013M2.16 adaptation and concurrency design"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "docs/milestones/A440-U2.0-INTEGRATED-FOUNDATION.md",
+      "project_number": "P0010",
+      "document_number": "D000020",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0010-D000020-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "200bc1c0a5c34311be2942ac5588746f439699f3627d50ddd050e575b98ed7dd",
+      "bytes": 3149,
+      "github_blob_sha": "f1db60d655b7105b0bd567a3f0a4ca9e920bc9ba",
+      "source_snapshot_commit": "3e9996ba03a3e41cc449fdf63965e91b5a4d1794",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [
+        {
+          "line": 4,
+          "text": "**Date:** 2026-11-03"
+        }
+      ],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "4e5ae4776a76eccc56a8a5b206a818b25f2a40e9",
+          "author_date": "2026-11-03T16:22:01Z",
+          "committer_date": "2026-11-03T16:22:01Z",
+          "subject": "feat(a440): consolidated U2.0 universal foundation, lab release and development log"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "4e5ae4776a76eccc56a8a5b206a818b25f2a40e9",
+          "author_date": "2026-11-03T16:22:01Z",
+          "committer_date": "2026-11-03T16:22:01Z",
+          "subject": "feat(a440): consolidated U2.0 universal foundation, lab release and development log"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "docs/milestones/A440-U2.1-VALIDATION-AND-WEIGHT-AUDIT.md",
+      "project_number": "P0010",
+      "document_number": "D000021",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0010-D000021-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "9fabc54100547def5346d80b3c3b8d78009619040520292dc6e7e0d8b78f1e85",
+      "bytes": 5227,
+      "github_blob_sha": "9ee2bfd69caeda0ff41b1cbdd9091cc696fc800e",
+      "source_snapshot_commit": "3e9996ba03a3e41cc449fdf63965e91b5a4d1794",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [
+        {
+          "line": 4,
+          "text": "**Date:** 2026-11-03"
+        },
+        {
+          "line": 8,
+          "text": "Versioned, unmodified release: `labs/a440-quarter-lab-v0.2.1/`."
+        }
+      ],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "0323c19f1a3d264f8f8a34dfb9303c64b9bf8884",
+          "author_date": "2026-11-03T18:17:03Z",
+          "committer_date": "2026-11-03T18:17:03Z",
+          "subject": "feat(a440): publish U2.1 model and consolidated weight, seven-industry, dataset audit"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "0323c19f1a3d264f8f8a34dfb9303c64b9bf8884",
+          "author_date": "2026-11-03T18:17:03Z",
+          "committer_date": "2026-11-03T18:17:03Z",
+          "subject": "feat(a440): publish U2.1 model and consolidated weight, seven-industry, dataset audit"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "docs/milestones/A440-U2.2-TRAINING-AND-ISOLATION-GATES.md",
+      "project_number": "P0010",
+      "document_number": "D000022",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0010-D000022-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "6d874f0ec79bdc881d3c5e5f496a0e9b3e5db844e6f3691fc217d48eeca7f942",
+      "bytes": 3273,
+      "github_blob_sha": "848eae304442c1d5711fc4c0deed10cd51a9996e",
+      "source_snapshot_commit": "3e9996ba03a3e41cc449fdf63965e91b5a4d1794",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [
+        {
+          "line": 4,
+          "text": "**Date:** 2026-11-03"
+        }
+      ],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "0323c19f1a3d264f8f8a34dfb9303c64b9bf8884",
+          "author_date": "2026-11-03T18:17:03Z",
+          "committer_date": "2026-11-03T18:17:03Z",
+          "subject": "feat(a440): publish U2.1 model and consolidated weight, seven-industry, dataset audit"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "0323c19f1a3d264f8f8a34dfb9303c64b9bf8884",
+          "author_date": "2026-11-03T18:17:03Z",
+          "committer_date": "2026-11-03T18:17:03Z",
+          "subject": "feat(a440): publish U2.1 model and consolidated weight, seven-industry, dataset audit"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "docs/milestones/M1-README.md",
+      "project_number": "P0010",
+      "document_number": "D000023",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0010-D000023-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "c6dbb1bf69e6286ab6aa256873ba5ab7a37a22df536c5c592334e3a567275edb",
+      "bytes": 1194,
+      "github_blob_sha": "405125f5dacc829ed4152751c3cc578112c4dffb",
+      "source_snapshot_commit": "3e9996ba03a3e41cc449fdf63965e91b5a4d1794",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "0b956018d6802634db2efad0e375ce7b9dd1b7f2",
+          "author_date": "2026-11-02T03:52:09Z",
+          "committer_date": "2026-11-02T03:52:09Z",
+          "subject": "feat(bcipitch): establish verified M1 evidence pipeline"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "0b956018d6802634db2efad0e375ce7b9dd1b7f2",
+          "author_date": "2026-11-02T03:52:09Z",
+          "committer_date": "2026-11-02T03:52:09Z",
+          "subject": "feat(bcipitch): establish verified M1 evidence pipeline"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "docs/milestones/M2-NEURAL-FOUNDATION.md",
+      "project_number": "P0010",
+      "document_number": "D000024",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0010-D000024-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "6304b3df73f22e21cb79d63da69a19b52f2e7b157b9ce248cfc330164334c2e1",
+      "bytes": 2016,
+      "github_blob_sha": "2a1c59ad935cea93e72fd320d9043270d68877c8",
+      "source_snapshot_commit": "3e9996ba03a3e41cc449fdf63965e91b5a4d1794",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [
+        {
+          "line": 4,
+          "text": "**Version:** 0.2.0"
+        }
+      ],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "ec553e6b201bdc05848ce769e8ed20fac18a33a7",
+          "author_date": "2026-11-02T03:54:53Z",
+          "committer_date": "2026-11-02T03:54:53Z",
+          "subject": "feat(bcipitch): add A440 neural foundation and M2 evaluation"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "ec553e6b201bdc05848ce769e8ed20fac18a33a7",
+          "author_date": "2026-11-02T03:54:53Z",
+          "committer_date": "2026-11-02T03:54:53Z",
+          "subject": "feat(bcipitch): add A440 neural foundation and M2 evaluation"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "docs/milestones/M2-RESEARCH.md",
+      "project_number": "P0010",
+      "document_number": "D000025",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0010-D000025-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "77b19ed366d89a6af38959a893cdf9324651d41700de607a34edeeba7aca9882",
+      "bytes": 1880,
+      "github_blob_sha": "fd0b8da3b7782ca50c746a52c357a8ccc566d13c",
+      "source_snapshot_commit": "3e9996ba03a3e41cc449fdf63965e91b5a4d1794",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "6409a9a77fca91625d937d64f818354a1cca76ec",
+          "author_date": "2026-11-02T03:58:30Z",
+          "committer_date": "2026-11-02T03:58:30Z",
+          "subject": "research(bcipitch): add controlled Octet and harmonic benchmarks"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "6409a9a77fca91625d937d64f818354a1cca76ec",
+          "author_date": "2026-11-02T03:58:30Z",
+          "committer_date": "2026-11-02T03:58:30Z",
+          "subject": "research(bcipitch): add controlled Octet and harmonic benchmarks"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "docs/milestones/M4.1-LEARNED-TRUTH.md",
+      "project_number": "P0010",
+      "document_number": "D000026",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0010-D000026-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "5168281c7af9fb34300321926cd391a95bc854a001d84ae450d0c86badad0673",
+      "bytes": 1798,
+      "github_blob_sha": "b9b03c826f0341f53f4a524c6dad8010ee3ce557",
+      "source_snapshot_commit": "3e9996ba03a3e41cc449fdf63965e91b5a4d1794",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [
+        {
+          "line": 5,
+          "text": "**Version:** 0.1.0  "
+        }
+      ],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "6c3d50c8ceef39f8e9cc1d1abd98bd680eff6bf5",
+          "author_date": "2026-11-02T13:54:28Z",
+          "committer_date": "2026-11-02T13:54:28Z",
+          "subject": "feat(a440): publish M4.1\u2013M4.4 learned and chorded truth research with verified sources and FRED recovery"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "6c3d50c8ceef39f8e9cc1d1abd98bd680eff6bf5",
+          "author_date": "2026-11-02T13:54:28Z",
+          "committer_date": "2026-11-02T13:54:28Z",
+          "subject": "feat(a440): publish M4.1\u2013M4.4 learned and chorded truth research with verified sources and FRED recovery"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "docs/milestones/M4.2-CHORDED-TRUTH.md",
+      "project_number": "P0010",
+      "document_number": "D000027",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0010-D000027-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "348c50b13711bc2b3d8e085855ea0ca1325ef09bfee22c9ccc83108270f8ed18",
+      "bytes": 1510,
+      "github_blob_sha": "1767d4cc7f80c82d91637db9c72208fd526ba254",
+      "source_snapshot_commit": "3e9996ba03a3e41cc449fdf63965e91b5a4d1794",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [
+        {
+          "line": 5,
+          "text": "**Version:** 0.1.0  "
+        }
+      ],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "6c3d50c8ceef39f8e9cc1d1abd98bd680eff6bf5",
+          "author_date": "2026-11-02T13:54:28Z",
+          "committer_date": "2026-11-02T13:54:28Z",
+          "subject": "feat(a440): publish M4.1\u2013M4.4 learned and chorded truth research with verified sources and FRED recovery"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "6c3d50c8ceef39f8e9cc1d1abd98bd680eff6bf5",
+          "author_date": "2026-11-02T13:54:28Z",
+          "committer_date": "2026-11-02T13:54:28Z",
+          "subject": "feat(a440): publish M4.1\u2013M4.4 learned and chorded truth research with verified sources and FRED recovery"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "docs/milestones/M4.3-ANALYTICAL-INTELLIGENCE.md",
+      "project_number": "P0010",
+      "document_number": "D000028",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0010-D000028-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "bde44b15b32948b85c20b419af022e82ba328bedac3c809c2e3b87b10ee5e4f7",
+      "bytes": 3818,
+      "github_blob_sha": "d71392dcf3dee2765331ddeda64ab9bdc41128fa",
+      "source_snapshot_commit": "3e9996ba03a3e41cc449fdf63965e91b5a4d1794",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [
+        {
+          "line": 5,
+          "text": "**Version:** 0.1.0  "
+        }
+      ],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "6c3d50c8ceef39f8e9cc1d1abd98bd680eff6bf5",
+          "author_date": "2026-11-02T13:54:28Z",
+          "committer_date": "2026-11-02T13:54:28Z",
+          "subject": "feat(a440): publish M4.1\u2013M4.4 learned and chorded truth research with verified sources and FRED recovery"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "6c3d50c8ceef39f8e9cc1d1abd98bd680eff6bf5",
+          "author_date": "2026-11-02T13:54:28Z",
+          "committer_date": "2026-11-02T13:54:28Z",
+          "subject": "feat(a440): publish M4.1\u2013M4.4 learned and chorded truth research with verified sources and FRED recovery"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "docs/milestones/M4.4-PUBLICATION-NOTES.md",
+      "project_number": "P0010",
+      "document_number": "D000029",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0010-D000029-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "c71ecc4af90abcecc5de25bd3d1b0df764329ac8b8e813b71475e646830d7841",
+      "bytes": 3017,
+      "github_blob_sha": "47b8b1425bec0ee37f61f194c554746dab72be66",
+      "source_snapshot_commit": "3e9996ba03a3e41cc449fdf63965e91b5a4d1794",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [
+        {
+          "line": 5,
+          "text": "**Publication date:** 2026-11-02  "
+        }
+      ],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "6c3d50c8ceef39f8e9cc1d1abd98bd680eff6bf5",
+          "author_date": "2026-11-02T13:54:28Z",
+          "committer_date": "2026-11-02T13:54:28Z",
+          "subject": "feat(a440): publish M4.1\u2013M4.4 learned and chorded truth research with verified sources and FRED recovery"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "6c3d50c8ceef39f8e9cc1d1abd98bd680eff6bf5",
+          "author_date": "2026-11-02T13:54:28Z",
+          "committer_date": "2026-11-02T13:54:28Z",
+          "subject": "feat(a440): publish M4.1\u2013M4.4 learned and chorded truth research with verified sources and FRED recovery"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "docs/milestones/M4.4-REAL-WORLD-COMPARATIVE-LEARNING.md",
+      "project_number": "P0010",
+      "document_number": "D000030",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0010-D000030-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "476e252071685cc32149dccc83feff83169380f316df87e39fc3fcc5b5088dcc",
+      "bytes": 5100,
+      "github_blob_sha": "63a0ec7f4fd999d66ac7086b994b313824a37597",
+      "source_snapshot_commit": "3e9996ba03a3e41cc449fdf63965e91b5a4d1794",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [
+        {
+          "line": 5,
+          "text": "**Version:** v0.1.0  "
+        }
+      ],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "6c3d50c8ceef39f8e9cc1d1abd98bd680eff6bf5",
+          "author_date": "2026-11-02T13:54:28Z",
+          "committer_date": "2026-11-02T13:54:28Z",
+          "subject": "feat(a440): publish M4.1\u2013M4.4 learned and chorded truth research with verified sources and FRED recovery"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "6c3d50c8ceef39f8e9cc1d1abd98bd680eff6bf5",
+          "author_date": "2026-11-02T13:54:28Z",
+          "committer_date": "2026-11-02T13:54:28Z",
+          "subject": "feat(a440): publish M4.1\u2013M4.4 learned and chorded truth research with verified sources and FRED recovery"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "docs/milestones/M4.5-FINANCIAL-DATASET-v1.1.0.md",
+      "project_number": "P0010",
+      "document_number": "D000031",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0010-D000031-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "d801f0df02536c82f0c9bc82770b919240416a455e6c4ab3f97867ca119234f8",
+      "bytes": 2116,
+      "github_blob_sha": "e7d2d2408a05371104bc650fa7d0dced592b0957",
+      "source_snapshot_commit": "3e9996ba03a3e41cc449fdf63965e91b5a4d1794",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "4518399cdb4f1ad4f570e924683390a8a43c5afd",
+          "author_date": "2026-11-02T15:27:04Z",
+          "committer_date": "2026-11-02T15:27:04Z",
+          "subject": "docs(a440): register verified financial dataset v1.1.0 and safe publisher"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "4518399cdb4f1ad4f570e924683390a8a43c5afd",
+          "author_date": "2026-11-02T15:27:04Z",
+          "committer_date": "2026-11-02T15:27:04Z",
+          "subject": "docs(a440): register verified financial dataset v1.1.0 and safe publisher"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "docs/milestones/M5-GITHUB-PUBLISHING.md",
+      "project_number": "P0010",
+      "document_number": "D000032",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0010-D000032-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "7c406839af7f0293350255f1a1804515427ab8b3b48fa4e29054a96aa57ba88c",
+      "bytes": 2033,
+      "github_blob_sha": "405e4b6eee614e268d97afabb3a809699deb1aab",
+      "source_snapshot_commit": "3e9996ba03a3e41cc449fdf63965e91b5a4d1794",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [
+        {
+          "line": 7,
+          "text": "**Version:** 1.0"
+        }
+      ],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "c675a10b6b9fa294fd9c079e381de41d9bc50f95",
+          "author_date": "2026-11-02T04:08:16Z",
+          "committer_date": "2026-11-02T04:08:16Z",
+          "subject": "release(bcipitch): establish five-commit publication infrastructure"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "c675a10b6b9fa294fd9c079e381de41d9bc50f95",
+          "author_date": "2026-11-02T04:08:16Z",
+          "committer_date": "2026-11-02T04:08:16Z",
+          "subject": "release(bcipitch): establish five-commit publication infrastructure"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "labs/a440-quarter-lab-v0.1.2/README.md",
+      "project_number": "P0010",
+      "document_number": "D000033",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0010-D000033-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "b56d81c9717a8d4b83dea2f744f9c7c5fc8e8b10e8954db4337281229eb16f4c",
+      "bytes": 4907,
+      "github_blob_sha": "5b31f903103a2359b8a89db4123cfaf1fc2e0787",
+      "source_snapshot_commit": "3e9996ba03a3e41cc449fdf63965e91b5a4d1794",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [
+        {
+          "line": 4,
+          "text": "**Version:** v0.1.2 \u00b7 Research Integration Milestone  "
+        }
+      ],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "05e13220b779f62308bf777227086d6fabcc3a11",
+          "author_date": "2026-11-02T22:07:37Z",
+          "committer_date": "2026-11-02T22:07:37Z",
+          "subject": "research(a440): publish verified 20-endpoint quarterly Docker integration lab v0.1.2"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "05e13220b779f62308bf777227086d6fabcc3a11",
+          "author_date": "2026-11-02T22:07:37Z",
+          "committer_date": "2026-11-02T22:07:37Z",
+          "subject": "research(a440): publish verified 20-endpoint quarterly Docker integration lab v0.1.2"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "labs/a440-quarter-lab-v0.1.2/docs/INTEGRATION-TEST-2026-11-02.md",
+      "project_number": "P0010",
+      "document_number": "D000034",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0010-D000034-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "cf80ec9a0901d8b2fd10100451cf7ffc98a70b79b2ccd3594cf4bcf76e377940",
+      "bytes": 3904,
+      "github_blob_sha": "542dbffc8ca633aa859be95e802f12b73526bfd5",
+      "source_snapshot_commit": "3e9996ba03a3e41cc449fdf63965e91b5a4d1794",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [
+        {
+          "line": 5,
+          "text": "**Recorded date:** 2026-11-02  "
+        }
+      ],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "05e13220b779f62308bf777227086d6fabcc3a11",
+          "author_date": "2026-11-02T22:07:37Z",
+          "committer_date": "2026-11-02T22:07:37Z",
+          "subject": "research(a440): publish verified 20-endpoint quarterly Docker integration lab v0.1.2"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "05e13220b779f62308bf777227086d6fabcc3a11",
+          "author_date": "2026-11-02T22:07:37Z",
+          "committer_date": "2026-11-02T22:07:37Z",
+          "subject": "research(a440): publish verified 20-endpoint quarterly Docker integration lab v0.1.2"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "labs/a440-quarter-lab-v0.2.0/README.md",
+      "project_number": "P0010",
+      "document_number": "D000035",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0010-D000035-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "f337d62ce76f2d2b3a5e7a0586ec0f76f879952b1b1dd2e66c93c24ae6560977",
+      "bytes": 3045,
+      "github_blob_sha": "34c1abb2f6c36728cddfc73c71e6a8d74b5a2c5c",
+      "source_snapshot_commit": "3e9996ba03a3e41cc449fdf63965e91b5a4d1794",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "4e5ae4776a76eccc56a8a5b206a818b25f2a40e9",
+          "author_date": "2026-11-03T16:22:01Z",
+          "committer_date": "2026-11-03T16:22:01Z",
+          "subject": "feat(a440): consolidated U2.0 universal foundation, lab release and development log"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "4e5ae4776a76eccc56a8a5b206a818b25f2a40e9",
+          "author_date": "2026-11-03T16:22:01Z",
+          "committer_date": "2026-11-03T16:22:01Z",
+          "subject": "feat(a440): consolidated U2.0 universal foundation, lab release and development log"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    },
+    {
+      "path": "labs/a440-quarter-lab-v0.2.1/README.md",
+      "project_number": "P0010",
+      "document_number": "D000036",
+      "revision": 1,
+      "developer_initials": "CJB",
+      "lead_developer": "Chance Joaquin Boone",
+      "developer_seal": "CJB-DEV-2026-12-06-P0010-D000036-R0001",
+      "seal_issued_date": "2026-12-06",
+      "sha256": "87c8d6044317d6bfcb5901f4058f26157e3925a275e97c1c99b68ce54dab0fc0",
+      "bytes": 3366,
+      "github_blob_sha": "cedd651a2b4ca87d09fab00aa182bc0191775a27",
+      "source_snapshot_commit": "3e9996ba03a3e41cc449fdf63965e91b5a4d1794",
+      "source_bytes_modified": false,
+      "source_timestamps_modified": false,
+      "embedded_core_properties": {},
+      "source_original_created_at": null,
+      "source_original_created_at_basis": "NOT_ESTABLISHED",
+      "declared_source_metadata": [],
+      "git_history": {
+        "most_recent_change": {
+          "sha": "0323c19f1a3d264f8f8a34dfb9303c64b9bf8884",
+          "author_date": "2026-11-03T18:17:03Z",
+          "committer_date": "2026-11-03T18:17:03Z",
+          "subject": "feat(a440): publish U2.1 model and consolidated weight, seven-industry, dataset audit"
+        },
+        "first_available_commit_for_current_path": {
+          "sha": "0323c19f1a3d264f8f8a34dfb9303c64b9bf8884",
+          "author_date": "2026-11-03T18:17:03Z",
+          "committer_date": "2026-11-03T18:17:03Z",
+          "subject": "feat(a440): publish U2.1 model and consolidated weight, seven-industry, dataset audit"
+        },
+        "history_page_complete": true,
+        "history_error": null,
+        "caveat": "Git dates preserve repository history; path history may start after a rename/import and does not establish original document creation."
+      },
+      "developer_log_alignment": {
+        "status": "NO_DEVELOPER_LOG_AVAILABLE",
+        "references": []
+      }
+    }
+  ]
+}
